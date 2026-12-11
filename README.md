@@ -1,7 +1,7 @@
-# Fieldwork Calculator 1.1
+# EngineeredPlans dashboard
 
-Site, elevation, spatial separation, lighting and foundation opening calculations by Engineered Plans.
+Site, elevation, lighting and spatial separation calculators by Engineered Plans.
 
-Browser edition. Use Save As to save a .fieldwork project and Open to restore it. Depending on browser support, Save may download a new copy instead of overwriting. Project inputs are handled in the browser; this site does not provide cloud project storage.
+Latest calculator updates: editable lighting window lists, compact spatial separation summaries with square feet before square metres, and two-decimal area displays.
 
-Enable GitHub Pages from the main branch, root folder.
+Use Save As and Open for local .fieldwork project files. Employee Portal configuration and email delivery setup are still in progress; it is not ready for team use.
